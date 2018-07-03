@@ -1,1 +1,1 @@
-* [Contributing](Contributing.md)
+* [Contributing](Contributing)
